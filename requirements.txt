@@ -1,0 +1,5 @@
+langchain
+langchain-ollama
+langchain-chroma
+openai
+openai-agents[litellm]
